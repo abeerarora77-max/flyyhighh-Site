@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flyy Highh — Corporate Travel Management</title>
+<link rel="canonical" href="https://flyyhighh.com/">
+<meta property="og:title" content="Flyy Highh — Corporate Travel Management">
+<meta property="og:description" content="Flat retainer. Zero markup. A dedicated travel executive for every trip.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0e0d0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230e0d0b'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23c9a96e' text-anchor='middle'%3EFH%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Corporate travel management for executive teams. Flat monthly retainer, zero markup, dedicated travel executive for every trip.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #0e0d0b;
+  --cream: #f7f4ef;
+  --warm: #f0ebe2;
+  --gold: #c9a96e;
+  --gold-light: #e8d5b0;
+  --slate: #3d3a35;
+  --muted: #7a7570;
+  --accent: #1a3a2e;
+  --white: #ffffff;
+  --border: rgba(14,13,11,0.09);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body { font-family: 'DM Sans', sans-serif; background: var(--cream); color: var(--ink); line-height: 1.6; overflow-x: hidden; }
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+
+/* ─── NAV ─── */
+nav { position:fixed; top:0; left:0; right:0; z-index:200; height:64px; display:flex; align-items:center; justify-content:space-between; padding:0 52px; background:rgba(14,13,11,0.0); transition:background .3s,box-shadow .3s,backdrop-filter .3s; }
+nav.solid { background:rgba(14,13,11,0.92); backdrop-filter:blur(14px); box-shadow:0 2px 24px rgba(0,0,0,.2); }
+.nav-logo { font-family:'Cormorant Garamond',serif; font-size:22px; font-weight:600; letter-spacing:.04em; color:#fff; }
+.nav-center { display:flex; gap:32px; align-items:center; list-style:none; }
+.nav-center a { font-size:12.5px; font-weight:500; color:rgba(255,255,255,.88); letter-spacing:.08em; text-transform:uppercase; transition:color .2s; }
+.nav-center a:hover { color:var(--gold); }
+.btn-nav-cta { font-size:12px; font-weight:600; color:var(--ink); background:#fff; padding:11px 22px; letter-spacing:.05em; text-transform:uppercase; border-radius:3px; transition:background .2s; cursor:pointer; border:none; }
+.btn-nav-cta:hover { background:var(--gold-light); }
+
+/* ─── HERO ─── */
+.hero { position:relative; min-height:100vh; display:flex; align-items:center; justify-content:center; overflow:hidden; background:url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat #0e0d0b; }
+.hero-video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0; }
+.hero-overlay { position:absolute; inset:0; background:linear-gradient(180deg,rgba(14,13,11,.42) 0%,rgba(14,13,11,.72) 100%); z-index:1; }
+.hero-content { position:relative; z-index:2; text-align:center; padding:0 24px; max-width:680px; }
+.hero-eyebrow { font-size:12px; font-weight:500; letter-spacing:.25em; text-transform:uppercase; color:rgba(255,255,255,.65); margin-bottom:22px; }
+.hero-word { font-family:'Cormorant Garamond',serif; font-size:clamp(52px,8vw,96px); font-weight:500; color:#fff; line-height:1; }
+.scroll-cue { position:absolute; bottom:32px; left:50%; transform:translateX(-50%); color:rgba(255,255,255,.5); font-size:20px; z-index:2; animation:bob 2s ease-in-out infinite; }
+@keyframes bob { 0%,100%{transform:translate(-50%,0);} 50%{transform:translate(-50%,6px);} }
+
+/* ─── ABOVE THE ORDINARY ─── */
+.ato { position:relative; background:var(--cream); padding:120px 40px; text-align:center; overflow:hidden; }
+.ato-eyebrow { font-size:11px; font-weight:500; letter-spacing:.25em; text-transform:uppercase; color:var(--muted); margin-bottom:36px; }
+.ato-photo { position:relative; width:560px; max-width:90vw; height:420px; margin:0 auto; border-radius:50%/45%; overflow:hidden; background:#0d1620; display:flex; align-items:center; justify-content:center; }
+.ato-video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.ato-overlay { position:absolute; inset:0; background:rgba(14,13,11,.38); }
+.ato-text { position:relative; z-index:2; font-family:'Cormorant Garamond',serif; font-size:clamp(28px,3.4vw,44px); letter-spacing:.06em; text-transform:uppercase; color:#fff; }
+
+/* ─── SHARED SECTION ─── */
+.sec { padding:108px 80px; }
+.sec-warm { background:var(--warm); }
+.sec-header { max-width:640px; margin:0 auto; text-align:center; }
+.tag { font-size:11px; font-weight:500; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); display:block; margin-bottom:16px; }
+.h2 { font-family:'Cormorant Garamond',serif; font-size:clamp(34px,3.6vw,50px); font-weight:500; line-height:1.12; letter-spacing:-.01em; color:var(--ink); }
+.h2 em { font-style:italic; color:var(--accent); }
+.lead { font-size:15.5px; font-weight:300; color:var(--slate); line-height:1.8; max-width:520px; margin:18px auto 0; }
+
+/* ─── CONCIERGE GRID ─── */
+.concierge-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--border); margin-top:64px; border:1px solid var(--border); }
+.cc-card { background:var(--white); padding:36px 30px; }
+.cc-num { font-size:11px; font-weight:500; color:var(--gold); letter-spacing:.08em; margin-bottom:18px; display:block; }
+.cc-title { font-family:'Cormorant Garamond',serif; font-size:19px; color:var(--ink); margin-bottom:8px; }
+.cc-body { font-size:13px; font-weight:300; color:var(--slate); line-height:1.6; }
+
+/* ─── FOUNDER ─── */
+.founder-layout { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; max-width:1180px; margin:0 auto; }
+.founder-photo-wrap { aspect-ratio:4/5; overflow:hidden; background:var(--ink); display:flex; align-items:center; justify-content:center; }
+.founder-photo-wrap img { width:100%; height:100%; object-fit:cover; object-position:top center; }
+.founder-initials { font-family:'Cormorant Garamond',serif; font-size:96px; font-weight:400; color:var(--gold-light); }
+.founder-name { font-family:'Cormorant Garamond',serif; font-size:38px; font-weight:500; color:var(--ink); line-height:1.1; margin-bottom:4px; }
+.founder-title { font-size:13px; font-weight:400; color:var(--gold); letter-spacing:.04em; margin-bottom:28px; text-transform:uppercase; }
+.founder-body p { font-size:15px; font-weight:300; color:var(--slate); line-height:1.8; margin-bottom:16px; }
+
+/* ─── COMPARISON ─── */
+.switch-grid { display:grid; grid-template-columns:1fr auto 1fr; gap:0; margin-top:64px; max-width:1000px; margin-left:auto; margin-right:auto; }
+.switch-col { border:1px solid var(--border); }
+.switch-col.us { background:var(--ink); border-color:rgba(201,169,110,.25); }
+.switch-col-head { padding:24px 32px; border-bottom:1px solid var(--border); }
+.switch-col.us .switch-col-head { border-bottom-color:rgba(201,169,110,.2); }
+.switch-label { font-size:11px; font-weight:500; letter-spacing:.1em; text-transform:uppercase; }
+.switch-label.them { color:var(--muted); }
+.switch-label.us { color:var(--gold); }
+.sch-name { font-family:'Cormorant Garamond',serif; font-size:21px; font-weight:500; margin-top:2px; }
+.sch-name.them { color:var(--ink); }
+.sch-name.us { color:#fff; }
+.switch-row { display:flex; align-items:flex-start; gap:12px; padding:18px 32px; border-bottom:1px solid var(--border); }
+.switch-col.us .switch-row { border-bottom-color:rgba(201,169,110,.12); }
+.switch-row:last-child { border-bottom:none; }
+.sw-text { font-size:13.5px; font-weight:300; color:var(--slate); line-height:1.5; }
+.switch-col.us .sw-text { color:rgba(247,244,239,.8); }
+.vs-divider { display:flex; align-items:center; justify-content:center; width:54px; }
+.vs-pill { background:var(--gold); color:var(--ink); font-size:11px; font-weight:600; letter-spacing:.06em; padding:8px; writing-mode:vertical-rl; }
+
+/* ─── TRAVEL AUDIT ─── */
+.audit-wrap { background:var(--white); padding:108px 80px; }
+.audit-layout { display:grid; grid-template-columns:1.3fr 1fr; gap:56px; margin-top:64px; max-width:1180px; margin-left:auto; margin-right:auto; align-items:start; }
+.audit-list { border:1px solid var(--border); }
+.audit-row { display:grid; grid-template-columns:56px 1fr; border-bottom:1px solid var(--border); }
+.audit-row:last-child { border-bottom:none; }
+.audit-num { background:var(--warm); display:flex; align-items:flex-start; justify-content:center; padding:24px 0; font-size:12px; font-weight:500; color:var(--gold); letter-spacing:.06em; }
+.audit-body { padding:22px 26px; }
+.audit-title { font-size:15px; font-weight:500; color:var(--ink); margin-bottom:6px; }
+.audit-desc { font-size:13px; font-weight:300; color:var(--slate); line-height:1.6; }
+.audit-card { background:var(--accent); padding:36px; }
+.audit-card-label { font-size:11px; font-weight:500; letter-spacing:.1em; text-transform:uppercase; color:rgba(201,169,110,.7); margin-bottom:16px; }
+.audit-card-title { font-family:'Cormorant Garamond',serif; font-size:24px; color:var(--cream); margin-bottom:14px; line-height:1.25; }
+.audit-card-body { font-size:13.5px; font-weight:300; color:rgba(247,244,239,.65); line-height:1.65; margin-bottom:20px; }
+.audit-card-note { font-size:12px; font-weight:300; color:rgba(247,244,239,.45); line-height:1.6; padding-top:18px; border-top:1px solid rgba(201,169,110,.15); margin-bottom:22px; }
+.audit-cta { display:block; text-align:center; padding:14px; background:var(--gold); color:var(--ink); font-size:12px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; border-radius:3px; cursor:pointer; border:none; width:100%; }
+
+/* ─── PRICING ─── */
+.pricing-wrap { background:var(--ink); padding:108px 80px; }
+.pricing-wrap .sec-header .lead { color:rgba(247,244,239,.55); }
+.pricing-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:rgba(201,169,110,.12); border:1px solid rgba(201,169,110,.12); margin-top:64px; max-width:1180px; margin-left:auto; margin-right:auto; }
+.plan { background:var(--ink); padding:44px 36px; position:relative; }
+.plan.featured { background:var(--accent); border:1px solid rgba(201,169,110,.25); }
+.plan-badge { position:absolute; top:-1px; left:50%; transform:translateX(-50%); background:var(--gold); color:var(--ink); font-size:10px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; padding:4px 14px; white-space:nowrap; }
+.plan-tier { font-size:11px; font-weight:500; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); margin-bottom:6px; }
+.plan-name { font-family:'Cormorant Garamond',serif; font-size:26px; font-weight:500; color:var(--cream); margin-bottom:4px; }
+.plan-range { font-size:12px; font-weight:300; color:rgba(247,244,239,.4); margin-bottom:32px; }
+.plan-price { font-family:'Cormorant Garamond',serif; font-size:46px; font-weight:400; color:var(--gold); line-height:1; }
+.plan-price.contact { font-size:30px; }
+.plan-mo { font-size:12px; color:rgba(247,244,239,.35); margin-bottom:32px; }
+.plan-hr { height:1px; background:rgba(201,169,110,.15); margin-bottom:26px; }
+.plan-features { list-style:none; display:flex; flex-direction:column; gap:10px; }
+.plan-features li { font-size:12.5px; font-weight:300; color:rgba(247,244,239,.65); display:flex; gap:10px; align-items:flex-start; line-height:1.5; }
+.plan-features li::before { content:'—'; color:var(--gold); font-size:11px; flex-shrink:0; margin-top:2px; }
+.plan-features li.highlight { color:rgba(247,244,239,.9); font-weight:400; }
+.plan-features li.highlight::before { content:'★'; font-size:9px; }
+.plan-link { display:block; margin-top:32px; text-align:center; padding:13px; border:1px solid rgba(201,169,110,.3); font-size:12px; font-weight:500; letter-spacing:.06em; text-transform:uppercase; color:var(--gold); cursor:pointer; background:transparent; width:100%; }
+.plan.featured .plan-link { background:var(--gold); color:var(--ink); border-color:var(--gold); }
+
+/* ─── RETREATS ─── */
+.retreats-wrap { background:#0a0908; padding:108px 80px; text-align:center; }
+.retreats-wrap .sec-header .lead { color:rgba(247,244,239,.5); }
+.retreat-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; max-width:1180px; margin:64px auto 0; }
+.retreat-card { background:linear-gradient(160deg,#2e2a24,#16140f); border:.5px solid rgba(255,255,255,.08); border-radius:6px; overflow:hidden; text-align:left; }
+.retreat-photo { height:140px; position:relative; }
+.retreat-tag { position:absolute; top:12px; left:12px; background:rgba(10,9,8,.75); color:rgba(255,255,255,.85); font-size:9.5px; letter-spacing:.08em; padding:5px 10px; border-radius:999px; text-transform:uppercase; }
+.retreat-body { padding:18px 18px 22px; }
+.retreat-name { font-family:'Cormorant Garamond',serif; font-size:18px; color:#fff; margin-bottom:8px; }
+.retreat-desc { font-size:12.5px; line-height:1.55; color:rgba(255,255,255,.6); }
+.retreat-cta { display:inline-block; margin-top:48px; border:1px solid rgba(255,255,255,.4); color:#fff; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; padding:14px 30px; border-radius:3px; cursor:pointer; background:transparent; }
+
+/* ─── FINAL CTA ─── */
+.cta-final { background:var(--ink); padding:140px 80px; text-align:center; }
+.cta-final .h2 { color:var(--cream); max-width:600px; margin:0 auto 18px; }
+.cta-final .lead { color:rgba(247,244,239,.55); margin:0 auto 44px; }
+.cta-actions { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; }
+.btn-cta { display:inline-block; background:var(--gold); color:var(--ink); padding:17px 38px; font-size:13px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; border-radius:3px; cursor:pointer; border:none; }
+.btn-cta-outline { display:inline-block; border:1px solid rgba(201,169,110,.3); color:rgba(247,244,239,.6); padding:16px 32px; font-size:13px; font-weight:400; letter-spacing:.04em; border-radius:3px; cursor:pointer; background:transparent; }
+
+/* ─── FOOTER ─── */
+footer { background:#080706; padding:72px 80px 36px; border-top:1px solid rgba(201,169,110,.1); }
+.footer-top { display:grid; grid-template-columns:1.6fr 1fr 1fr; gap:48px; padding-bottom:48px; border-bottom:1px solid rgba(247,244,239,.06); max-width:1180px; margin:0 auto; }
+.footer-logo { font-family:'Cormorant Garamond',serif; font-size:22px; font-weight:600; color:var(--cream); letter-spacing:.04em; display:block; margin-bottom:10px; }
+.footer-tagline { font-size:13px; font-weight:300; color:rgba(247,244,239,.4); line-height:1.65; max-width:260px; }
+.footer-col-h { font-size:11px; font-weight:500; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); margin-bottom:18px; }
+.footer-links { list-style:none; display:flex; flex-direction:column; gap:11px; }
+.footer-links a { font-size:13px; font-weight:300; color:rgba(247,244,239,.45); }
+.footer-bottom { display:flex; justify-content:space-between; align-items:center; padding-top:28px; font-size:12px; color:rgba(247,244,239,.2); max-width:1180px; margin:0 auto; }
+
+/* ─── MODAL BASE ─── */
+.modal-backdrop { display:none; position:fixed; inset:0; background:rgba(14,13,11,.72); z-index:900; backdrop-filter:blur(6px); align-items:center; justify-content:center; padding:24px; }
+.modal-backdrop.open { display:flex; }
+.modal { background:var(--cream); width:100%; max-width:560px; max-height:90vh; overflow-y:auto; position:relative; border-radius:4px; }
+.modal-head { padding:36px 40px 24px; border-bottom:1px solid var(--border); display:flex; align-items:flex-start; justify-content:space-between; gap:16px; }
+.modal-head-text .tag { text-align:left; }
+.modal-title { font-family:'Cormorant Garamond',serif; font-size:26px; font-weight:500; color:var(--ink); margin-top:4px; }
+.modal-close { background:none; border:none; font-size:22px; color:var(--muted); cursor:pointer; flex-shrink:0; padding:4px; line-height:1; margin-top:4px; }
+.modal-close:hover { color:var(--ink); }
+.modal-body { padding:32px 40px 40px; }
+
+/* ─── CONSULTATION FORM ─── */
+.form-row { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px; }
+.form-group { display:flex; flex-direction:column; gap:6px; margin-bottom:16px; }
+.form-group label { font-size:11.5px; font-weight:500; letter-spacing:.05em; color:var(--slate); text-transform:uppercase; }
+.form-group input,
+.form-group select,
+.form-group textarea { font-family:'DM Sans',sans-serif; font-size:14px; font-weight:300; color:var(--ink); background:#fff; border:1px solid rgba(14,13,11,.18); border-radius:3px; padding:11px 14px; outline:none; transition:border .2s; width:100%; }
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus { border-color:var(--gold); }
+.form-group textarea { resize:vertical; min-height:100px; }
+.form-group select { appearance:none; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%237a7570' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 14px center; padding-right:36px; }
+.form-note { font-size:12px; font-weight:300; color:var(--muted); margin-bottom:24px; line-height:1.6; }
+.btn-form-submit { width:100%; background:var(--ink); color:#fff; border:none; font-family:'DM Sans',sans-serif; font-size:13px; font-weight:500; letter-spacing:.06em; text-transform:uppercase; padding:16px; border-radius:3px; cursor:pointer; transition:background .2s; }
+.btn-form-submit:hover { background:var(--accent); }
+
+/* ─── EMAIL DRAFT CHOOSER ─── */
+.draft-grid { display:flex; flex-direction:column; gap:10px; }
+.draft-card { border:1px solid var(--border); background:#fff; padding:18px 20px; cursor:pointer; transition:border-color .2s, background .2s; display:flex; align-items:center; justify-content:space-between; gap:12px; border-radius:3px; }
+.draft-card:hover { border-color:var(--gold); background:var(--warm); }
+.draft-card-text .draft-label { font-size:14px; font-weight:400; color:var(--ink); margin-bottom:3px; }
+.draft-card-text .draft-desc { font-size:12px; font-weight:300; color:var(--muted); }
+.draft-arrow { color:var(--gold); font-size:16px; flex-shrink:0; }
+.draft-divider { text-align:center; font-size:12px; color:var(--muted); margin:8px 0; }
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:1100px){
+  .nav-center { display:none; }
+  .sec,.pricing-wrap,.retreats-wrap,.cta-final,footer,.ato,.audit-wrap { padding-left:28px; padding-right:28px; }
+  .founder-layout,.switch-grid,.audit-layout { grid-template-columns:1fr; }
+  .vs-divider { display:none; }
+  .pricing-grid,.concierge-grid,.retreat-grid { grid-template-columns:1fr; }
+  .footer-top { grid-template-columns:1fr; }
+  .form-row { grid-template-columns:1fr; }
+  .modal { max-width:100%; }
+}
+
+/* ═══ V2 ELEVATION + V3 POLISH — unified design system ═══ */
+:root { --r-card:18px; --r-img:22px; --ease:cubic-bezier(.22,1,.36,1); --dur-s:.3s; --dur-m:.5s; --dur-l:.8s;
+  --shadow-soft:0 2px 8px rgba(14,13,11,.04),0 12px 32px rgba(14,13,11,.07);
+  --shadow-lift:0 6px 16px rgba(14,13,11,.08),0 24px 56px rgba(14,13,11,.12); }
+::selection { background:var(--gold); color:var(--ink); }
+.rv { opacity:0; transform:translateY(26px); transition:opacity var(--dur-l) var(--ease), transform var(--dur-l) var(--ease); }
+.rv.in { opacity:1; transform:none; }
+.rv-d1{transition-delay:.08s}.rv-d2{transition-delay:.16s}.rv-d3{transition-delay:.24s}.rv-d4{transition-delay:.32s}
+nav { top:14px !important; left:20px !important; right:20px !important; height:60px !important; border-radius:999px; background:rgba(14,13,11,.55) !important; backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); border:1px solid rgba(255,255,255,.08); padding:0 12px 0 28px !important; box-shadow:0 4px 24px rgba(0,0,0,.18); transition:background var(--dur-m) var(--ease), box-shadow var(--dur-m) var(--ease) !important; }
+nav.solid { background:rgba(14,13,11,.88) !important; box-shadow:0 6px 28px rgba(0,0,0,.28) !important; }
+.nav-center { gap:38px; }
+.btn-nav-cta { border-radius:999px !important; padding:12px 24px !important; }
+.btn-cta,.btn-cta-outline,.audit-cta,.plan-link,.btn-form-submit,.retreat-cta { border-radius:999px !important; }
+.btn-cta,.audit-cta { padding-left:40px; padding-right:40px; }
+.btn-cta,.btn-nav-cta,.audit-cta,.plan-link,.btn-form-submit,.retreat-cta,.btn-cta-outline { transition:transform var(--dur-s) var(--ease), box-shadow var(--dur-m) var(--ease), background var(--dur-s) var(--ease), color var(--dur-s) var(--ease), border-color var(--dur-s) var(--ease) !important; }
+.btn-cta:hover,.audit-cta:hover { background:#d4b57e; transform:translateY(-1px); box-shadow:0 10px 26px rgba(201,169,110,.35); }
+.btn-nav-cta:hover { background:var(--gold-light); }
+.btn-form-submit:hover { background:var(--accent); transform:translateY(-1px); }
+.retreat-cta:hover { border-color:var(--gold); color:var(--gold); }
+.btn-cta-outline:hover { border-color:rgba(201,169,110,.7); color:var(--gold); }
+.cc-card,.plan,.dining-card,.exp-card,.audit-card { border-radius:var(--r-card); }
+.concierge-grid,.switch-col,.audit-list,.day-grid,.hotel-grid,.exp-grid { border-radius:var(--r-card); overflow:hidden; }
+.retreat-card { border-radius:var(--r-card) !important; overflow:hidden; }
+.modal { border-radius:20px !important; }
+.form-group input,.form-group select,.form-group textarea { border-radius:10px !important; transition:border-color var(--dur-s) var(--ease), box-shadow var(--dur-s) var(--ease); }
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus { border-color:var(--gold); box-shadow:0 0 0 3px rgba(201,169,110,.14); }
+.form-group { gap:7px; margin-bottom:18px; }
+.form-row { gap:18px; margin-bottom:18px; }
+.form-group select { cursor:pointer; }
+.handle-pill { border-radius:999px; transition:background var(--dur-s) var(--ease); }
+.handle-pill:hover { background:var(--accent); }
+.concierge-grid,.audit-list { box-shadow:var(--shadow-soft); }
+.cc-card,.plan,.dining-card,.hotel-card,.exp-card,.retreat-card { transition:transform var(--dur-m) var(--ease), box-shadow var(--dur-m) var(--ease), border-color var(--dur-m) var(--ease) !important; }
+.cc-card:hover,.dining-card:hover { transform:translateY(-3px); box-shadow:var(--shadow-lift) !important; }
+.hotel-card:hover { transform:translateY(-3px); box-shadow:var(--shadow-lift) !important; }
+.plan:hover { transform:translateY(-5px); box-shadow:0 18px 44px rgba(0,0,0,.35); }
+.retreat-card:hover { transform:translateY(-6px); box-shadow:0 22px 48px rgba(0,0,0,.45); border-color:rgba(201,169,110,.45); }
+.h2 { font-size:clamp(38px,4.2vw,58px) !important; letter-spacing:-.015em !important; margin-bottom:6px; }
+.lead { font-size:16px !important; line-height:1.85 !important; max-width:560px; }
+.tag { font-size:11.5px; letter-spacing:.22em !important; }
+.sec { padding-top:130px; padding-bottom:130px; }
+body { animation:pageIn .32s var(--ease); }
+@keyframes pageIn { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:none; } }
+@media (prefers-reduced-motion: reduce){ .rv{opacity:1;transform:none;transition:none;} *{animation:none !important;} }
+@media(max-width:700px){
+  nav { top:10px !important; left:10px !important; right:10px !important; height:54px !important; padding:0 8px 0 20px !important; }
+  .btn-nav-cta { padding:10px 16px !important; font-size:11px !important; }
+  .sec { padding-top:84px; padding-bottom:84px; }
+  .h2 { font-size:clamp(30px,8vw,40px) !important; }
+  .lead { font-size:15px !important; }
+}
+
+.hero-video { animation:heroZoom 22s ease-in-out infinite alternate; }
+@keyframes heroZoom { from{transform:scale(1);} to{transform:scale(1.07);} }
+.hero-eyebrow,.hero-word { opacity:0; animation:heroUp 1.4s var(--ease) forwards; }
+.hero-word { animation-delay:.25s; font-size:clamp(60px,9vw,120px) !important; }
+@keyframes heroUp { from{opacity:0;transform:translateY(24px);} to{opacity:1;transform:none;} }
+.hero-eyebrow { font-size:12.5px; letter-spacing:.3em; }
+.ato { padding:150px 40px; }
+.ato-photo { border-radius:50%/45%; box-shadow:0 30px 80px rgba(14,13,11,.25); }
+.audit-wrap,.pricing-wrap,.retreats-wrap,.cta-final { padding-top:130px; padding-bottom:130px; }
+.retreat-photo { height:170px; overflow:hidden; transition:transform var(--dur-l) var(--ease); }
+.retreat-card:hover .retreat-photo { transform:scale(1.03); }
+.retreat-card:hover .retreat-name { color:var(--gold-light); }
+.retreat-name { transition:color var(--dur-s) var(--ease); }
+.plan { border-radius:var(--r-card); }
+.pricing-grid { border-radius:calc(var(--r-card) + 6px); overflow:hidden; }
+.plan-badge { border-radius:0 0 10px 10px; }
+.switch-grid .switch-col { border-radius:var(--r-card); }
+.vs-pill { border-radius:999px; }
+.founder-photo-wrap { border-radius:var(--r-img); overflow:hidden; position:relative; }
+.founder-photo-wrap::before { content:'AA'; position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-family:'Cormorant Garamond',serif; font-size:110px; font-weight:400; color:var(--gold-light); letter-spacing:.05em; }
+.founder-photo-wrap img { position:relative; z-index:1; }
+@media(max-width:700px){
+  .hero-word { font-size:clamp(46px,13vw,72px) !important; }
+  .ato { padding:90px 20px; }
+  .ato-photo { height:300px; }
+  .audit-wrap,.pricing-wrap,.retreats-wrap,.cta-final { padding-top:84px; padding-bottom:84px; }
+}
+</style>
+<script>
+/* Instant anchor positioning on arrival — smooth scroll only for in-page clicks */
+if (location.hash) {
+  document.documentElement.style.scrollBehavior = 'auto';
+  window.addEventListener('load', function(){ setTimeout(function(){ document.documentElement.style.scrollBehavior = ''; }, 120); });
+}
+</script>
+</head>
+<body>
+
+<!-- ─── NAV ─── -->
+<nav id="navbar">
+  <a href="#top" class="nav-logo">Flyy Highh</a>
+  <ul class="nav-center">
+    <li><a href="#how-it-works">How It Works</a></li>
+    <li><a href="#for-companies">For Companies</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#founder">About</a></li>
+  </ul>
+  <button class="btn-nav-cta" onclick="openModal('modal-consult')">Request a Consultation</button>
+</nav>
+
+<!-- ─── HERO ─── -->
+<!-- ASSET: replace src with the actual airport terminal video filename Kartik has -->
+<section class="hero" id="top">
+  <video class="hero-video" autoplay muted loop playsinline preload="auto">
+    <source src="assets/hero-airport-terminal.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Corporate Travel, Redefined</div>
+    <div class="hero-word">Flyy Highh</div>
+  </div>
+  <div class="scroll-cue">↓</div>
+</section>
+
+<!-- ─── ABOVE THE ORDINARY ─── -->
+<!-- ASSET: replace src with Hong Kong Victoria Harbour blue-hour video/still -->
+<section class="ato">
+
+  <div class="ato-photo">
+    <img src="https://images.unsplash.com/photo-1536599018102-9f803c140fc1?auto=format&fit=crop&w=1600&q=80" onerror="this.style.display='none'" alt="Hong Kong Victoria Harbour by night" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;">
+    <div class="ato-overlay"></div>
+    <div class="ato-text">Above the Ordinary</div>
+  </div>
+</section>
+
+<!-- ─── VALUE PROPOSITION ─── -->
+<section class="sec" id="how-it-works">
+  <div class="sec-header">
+    <span class="tag">Built Differently</span>
+    <h2 class="h2">Travel Management,<br><em>Without the Markup</em></h2>
+    <p class="lead" style="font-weight:500;color:var(--ink);">Zero markup. Full transparency. A dedicated travel executive for every trip.</p>
+    <p class="lead">Most travel management companies earn more when you spend more. We don't.<br><br>Flyy Highh works on a flat monthly retainer, giving you access to negotiated B2B contract fares, complete cost transparency, and dedicated travel management — without hidden markups or transaction fees.</p>
+  </div>
+</section>
+
+<!-- ─── HUMAN CONCIERGE ─── -->
+<section class="sec sec-warm" id="for-companies">
+  <div class="sec-header">
+    <span class="tag">Dedicated Support</span>
+    <h2 class="h2">A Dedicated Travel Executive,<br><em>Not a Ticketing Queue</em></h2>
+    <p class="lead">Every client is paired with one person who owns the entire trip — and who's the one you call when something goes wrong, not just when you're booking it.</p>
+  </div>
+  <div class="concierge-grid">
+    <div class="cc-card">
+      <span class="cc-num">01</span>
+      <div class="cc-title">One person, the whole trip</div>
+      <div class="cc-body">Flights, hotel, car, and dinner reservations held by the same person — not four disconnected confirmations.</div>
+    </div>
+    <div class="cc-card">
+      <span class="cc-num">02</span>
+      <div class="cc-title">Before you notice, not after you complain</div>
+      <div class="cc-body">Delays and gate changes flagged and rebooked before the traveler is even aware there was a problem.</div>
+    </div>
+    <div class="cc-card">
+      <span class="cc-num">03</span>
+      <div class="cc-title">A phone number, not a ticket queue</div>
+      <div class="cc-body">Direct line to your travel executive, any hour — not a support form and a wait time.</div>
+    </div>
+    <div class="cc-card">
+      <span class="cc-num">04</span>
+      <div class="cc-title">Knows your team, not just your itinerary</div>
+      <div class="cc-body">Seat, meal, and timing preferences carried forward automatically, so nothing gets re-asked trip after trip.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOUNDER ─── -->
+<!-- ASSET: replace with actual photo of Abeer, src="assets/abeer-arora.jpg" -->
+<section class="sec" id="founder">
+  <div class="founder-layout">
+    <div class="founder-photo-wrap">
+      <img src="assets/abeer-arora.jpg" alt="Abeer Arora — Founder, Flyy Highh" onerror="this.style.display='none'">
+    </div>
+    <div>
+      <span class="tag">Meet the Founder</span>
+      <div class="founder-name">Abeer Arora</div>
+      <div class="founder-title">Founder</div>
+      <div class="founder-body">
+        <p>Flyy Highh exists because corporate travel platforms often earn more as their clients spend more — and that's a difficult incentive for businesses to trust.</p>
+        <p>The operating model behind Flyy Highh was designed by Abeer to align our success with yours: a flat monthly retainer, complete cost transparency, and a dedicated travel executive who knows your team.</p>
+        <p>This isn't another platform your team has to learn. It's a long-term partnership with someone who understands your business, anticipates your travel needs, and manages every journey with complete transparency.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── COMPARISON ─── -->
+<section class="sec sec-warm">
+  <div class="sec-header">
+    <span class="tag">Why Companies Switch</span>
+    <h2 class="h2">Flyy Highh <em>vs.</em> The Old Way</h2>
+    <p class="lead">Whether you're managing travel in-house, using an online booking platform, or working with a traditional TMC, the challenges are often the same. Flyy Highh was built to solve them differently.</p>
+  </div>
+  <div class="switch-grid">
+    <div class="switch-col them">
+      <div class="switch-col-head">
+        <div class="switch-label them">The Status Quo</div>
+        <div class="sch-name them">Online Platforms &amp; Traditional TMCs</div>
+      </div>
+      <div class="switch-row"><span class="sw-text">Revenue often tied to booking volume, transaction fees, or markups</span></div>
+      <div class="switch-row"><span class="sw-text">Shared support teams or self-service platforms</span></div>
+      <div class="switch-row"><span class="sw-text">Per-transaction fees on bookings, changes, and cancellations</span></div>
+      <div class="switch-row"><span class="sw-text">Opaque pricing — markup baked into the fare, hard to audit</span></div>
+      <div class="switch-row"><span class="sw-text">Reactive support — you discover the issue before they do.</span></div>
+      <div class="switch-row"><span class="sw-text">Limited access to negotiated corporate contract fares</span></div>
+      <div class="switch-row"><span class="sw-text">Every trip starts from scratch</span></div>
+      <div class="switch-row"><span class="sw-text">Multiple vendors. Multiple contacts.</span></div>
+      <div class="switch-row"><span class="sw-text">Booking is the service</span></div>
+    </div>
+    <div class="vs-divider"><div class="vs-pill">VS</div></div>
+    <div class="switch-col us">
+      <div class="switch-col-head">
+        <div class="switch-label us">A Different Approach</div>
+        <div class="sch-name us">Flyy Highh</div>
+      </div>
+      <div class="switch-row"><span class="sw-text">Flat retainer — zero markup, always, regardless of how much you fly</span></div>
+      <div class="switch-row"><span class="sw-text">One dedicated travel executive who knows your team and manages every journey.</span></div>
+      <div class="switch-row"><span class="sw-text">No transaction fees — booking, changing, and rebooking covered by your retainer</span></div>
+      <div class="switch-row"><span class="sw-text">Complete line-item cost transparency on every booking.</span></div>
+      <div class="switch-row"><span class="sw-text">Proactive — disruptions flagged and rebooked before you notice</span></div>
+      <div class="switch-row"><span class="sw-text">Access to negotiated B2B contract fares.</span></div>
+      <div class="switch-row"><span class="sw-text">Your preferences, policies, and traveller profiles are remembered and managed continuously.</span></div>
+      <div class="switch-row"><span class="sw-text">One trusted partner for every aspect of business travel.</span></div>
+      <div class="switch-row"><span class="sw-text">Travel management is the service</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TRAVEL AUDIT ─── -->
+<section class="audit-wrap" id="audit">
+  <div class="sec-header">
+    <span class="tag">Free, No Obligation</span>
+    <h2 class="h2">Start With a Travel Audit</h2>
+    <p class="lead">Before you become a client, we'll review your company's travel programme to identify opportunities to reduce costs, strengthen policy compliance, improve traveller experience, and simplify day-to-day travel management.</p>
+  </div>
+  <div class="audit-layout">
+    <div class="audit-list">
+      <div class="audit-row">
+        <div class="audit-num">01</div>
+        <div class="audit-body">
+          <div class="audit-title">Travel Spend Review</div>
+          <div class="audit-desc">We review your travel spend to identify unnecessary costs, out-of-policy bookings, and opportunities to improve efficiency.</div>
+        </div>
+      </div>
+      <div class="audit-row">
+        <div class="audit-num">02</div>
+        <div class="audit-body">
+          <div class="audit-title">Itemized fee audit</div>
+          <div class="audit-desc">We flag every booking fee, change fee, and service charge on your invoices and identify unnecessary service charges and booking fees that may be increasing your travel costs.</div>
+        </div>
+      </div>
+      <div class="audit-row">
+        <div class="audit-num">03</div>
+        <div class="audit-body">
+          <div class="audit-title">Route and fare-class analysis</div>
+          <div class="audit-desc">We review your most frequently travelled routes to identify better fare strategies, scheduling efficiencies, and loyalty opportunities.</div>
+        </div>
+      </div>
+      <div class="audit-row">
+        <div class="audit-num">04</div>
+        <div class="audit-body">
+          <div class="audit-title">Policy review</div>
+          <div class="audit-desc">We assess whether your current travel policy is applied consistently, and where tightening or relaxing it would improve cost or compliance.</div>
+        </div>
+      </div>
+      <div class="audit-row">
+        <div class="audit-num">05</div>
+        <div class="audit-body">
+          <div class="audit-title">Market Pricing Benchmark</div>
+          <div class="audit-desc">We compare historical bookings against market pricing available at the time to identify potential savings opportunities.</div>
+        </div>
+      </div>
+    </div>
+    <div class="audit-card">
+      <div class="audit-card-label">What You Get</div>
+      <div class="audit-card-title">A documented audit, built from your own data</div>
+      <div class="audit-card-body">Every audit is built using your own travel data — not generic industry averages. You'll receive a written report outlining potential savings opportunities, policy gaps, booking trends, and recommendations specific to your business.</div>
+      <div class="audit-card-note">The audit typically takes up to two weeks and requires only your last 12 months of travel invoices. There is no cost, no obligation, and no commitment to move forward.</div>
+      <p style="font-size:12.5px;font-weight:300;color:rgba(247,244,239,.55);line-height:1.6;margin-bottom:18px;">Many companies discover that small operational changes can deliver meaningful savings without reducing traveller experience.</p>
+      <button class="audit-cta" onclick="openModal('modal-audit')">Request a Travel Audit</button>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PRICING ─── -->
+<section class="pricing-wrap" id="pricing">
+  <div class="sec-header">
+    <span class="tag">Pricing</span>
+    <h2 class="h2" style="color:var(--cream);">Simple, flat, transparent</h2>
+    <p class="lead">One monthly retainer. No booking fees, no markup, no surprises on your invoice.</p>
+  </div>
+  <div class="pricing-grid">
+
+    <!-- ASCENT -->
+    <div class="plan">
+      <div class="plan-tier">Ascent</div>
+      <div class="plan-name">Ascent</div>
+      <div class="plan-range">Up to 25 active business travellers</div>
+      <div class="plan-price">$1,500</div>
+      <div class="plan-mo">per month</div>
+      <div class="plan-hr"></div>
+      <p style="font-size:12.5px;font-weight:300;color:rgba(247,244,239,.5);line-height:1.6;margin-bottom:20px;font-style:italic;">The foundation for companies ready to manage corporate travel with transparency and precision.</p>
+      <ul class="plan-features">
+        <li>Corporate travel only</li>
+        <li>0% margin on all corporate bookings</li>
+        <li>Dedicated Travel Consultant</li>
+        <li>Business hours support (Mon–Fri)</li>
+        <li>Flight, hotel &amp; ground transport management</li>
+        <li>Access to negotiated B2B contract fares</li>
+        <li>Complete line-item cost transparency</li>
+        <li>Traveller profile management — passport, loyalty accounts, preferences</li>
+        <li>Group travel available at subscriber rates (not included in retainer)</li>
+        <li>Employee personal travel not included</li>
+      </ul>
+      <button class="plan-link" onclick="openModal('modal-consult')">Get Started</button>
+    </div>
+
+    <!-- ALTITUDE -->
+    <div class="plan featured">
+      <div class="plan-badge">Most Popular</div>
+      <div class="plan-tier">Altitude</div>
+      <div class="plan-name">Altitude</div>
+      <div class="plan-range">Up to 60 active business travellers</div>
+      <div class="plan-price">$3,500</div>
+      <div class="plan-mo">per month</div>
+      <div class="plan-hr"></div>
+      <p style="font-size:12.5px;font-weight:300;color:rgba(247,244,239,.5);line-height:1.6;margin-bottom:20px;font-style:italic;">Where growing travel programmes become strategic partnerships.</p>
+      <ul class="plan-features">
+        <li>Everything in Ascent</li>
+        <li class="highlight">Dedicated Travel Executive</li>
+        <li class="highlight">24/7 support — direct line to your travel executive</li>
+        <li class="highlight">0% margin on group business travel</li>
+        <li class="highlight">Preferred pricing for employee personal travel</li>
+        <li class="highlight">Corporate retreat planning included</li>
+        <li class="highlight">Quarterly travel reviews with your accounts team</li>
+        <li>Proactive disruption management — rebooked before you notice</li>
+        <li>Invoice documentation on request — cost data fully visible</li>
+      </ul>
+      <button class="plan-link" onclick="openModal('modal-consult')">Get Started</button>
+    </div>
+
+    <!-- SUMMIT -->
+    <div class="plan">
+      <div class="plan-tier">Summit</div>
+      <div class="plan-name">Summit</div>
+      <div class="plan-range">Custom</div>
+      <div class="plan-price contact">Contact Us</div>
+      <div class="plan-mo">bespoke scope</div>
+      <div class="plan-hr"></div>
+      <p style="font-size:12.5px;font-weight:300;color:rgba(247,244,239,.5);line-height:1.6;margin-bottom:20px;font-style:italic;">A bespoke travel partnership for organisations with complex, high-volume, and executive travel programmes.</p>
+      <ul class="plan-features">
+        <li>Unlimited active travellers</li>
+        <li class="highlight">Dedicated Account Team</li>
+        <li class="highlight">Executive &amp; board travel</li>
+        <li class="highlight">Unlimited group travel</li>
+        <li class="highlight">Corporate retreats &amp; conferences</li>
+        <li class="highlight">Leadership summits</li>
+        <li>On-site support</li>
+        <li>Executive concierge</li>
+        <li>Custom travel programme</li>
+      </ul>
+      <button class="plan-link" onclick="openModal('modal-consult')">Talk to Us</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ─── CORPORATE RETREATS ─── -->
+<section class="retreats-wrap" id="retreats">
+  <div class="sec-header">
+    <span class="tag">Corporate Retreats</span>
+    <h2 class="h2" style="color:#fff;">Where We Plan Offsites</h2>
+    <p style="font-size:15px;font-weight:300;color:rgba(247,244,239,.5);max-width:560px;margin:16px auto 0;line-height:1.8;">Every destination is curated with a specific objective in mind. Click any card for the full programme — sample itinerary, hotel recommendations, dining, and experiences.</p>
+  </div>
+
+  <div style="margin-top:56px;max-width:1180px;margin-left:auto;margin-right:auto;">
+    <div style="font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:rgba(201,169,110,.6);margin-bottom:20px;">The Familiar</div>
+    <div class="retreat-grid" style="grid-template-columns:repeat(5,1fr)">
+      <a href="retreats/hamptons.html" class="retreat-card" style="cursor:pointer;display:block">
+        <div class="retreat-photo" style="background:linear-gradient(160deg,#0c2340,#2d6070);background-image:url('https://images.unsplash.com/photo-1499002238440-d264edd596ec?auto=format&fit=crop&w=900&q=80');background-size:cover;background-position:center;">
+          <span class="retreat-tag">Leadership Retreat</span>
+        </div>
+        <div class="retreat-body">
+          <div class="retreat-name">The Hamptons, NY</div>
+          <div class="retreat-desc">Ocean estates and Michelin dining, 90 minutes from Manhattan.</div>
+        </div>
+      </a>
+      <a href="retreats/scottsdale.html" class="retreat-card" style="cursor:pointer;display:block">
+        <div class="retreat-photo" style="background-image:url('https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=80'),linear-gradient(160deg,#3d1a0a,#b86030);background-size:cover;background-position:center;">
+          <span class="retreat-tag">Sales Kickoff</span>
+        </div>
+        <div class="retreat-body">
+          <div class="retreat-name">Scottsdale, AZ</div>
+          <div class="retreat-desc">300 days of sunshine, world-class resort infrastructure.</div>
+        </div>
+      </a>
+      <a href="retreats/napa-valley.html" class="retreat-card" style="cursor:pointer;display:block">
+        <div class="retreat-photo" style="background-image:url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=80'),linear-gradient(160deg,#1a3a10,#4a7a2a);background-size:cover;background-position:center;">
+          <span class="retreat-tag">Executive Strategy</span>
+        </div>
+        <div class="retreat-body">
+          <div class="retreat-name">Napa Valley, CA</div>
+          <div class="retreat-desc">Private wine estates and barrel-room strategy sessions.</div>
+        </div>
+      </a>
+      <a href="retreats/puerto-rico.html" class="retreat-card" style="cursor:pointer;display:block">
+        <div class="retreat-photo" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80'),linear-gradient(160deg,#0a3040,#1a8a70);background-size:cover;background-position:center;">
+          <span class="retreat-tag">Executive Offsite</span>
+        </div>
+        <div class="retreat-body">
+          <div class="retreat-name">Puerto Rico</div>
+          <div class="retreat-desc">No passport needed. Caribbean quality, domestic logistics.</div>
+        </div>
+      </a>
+      <a href="retreats/los-cabos.html" class="retreat-card" style="cursor:pointer;display:block">
+        <div class="retreat-photo" style="background-image:url('https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=80'),linear-gradient(160deg,#1a3a2e,#2d7060);background-size:cover;background-position:center;">
+          <span class="retreat-tag">Incentive Travel</span>
+        </div>
+        <div class="retreat-body">
+          <div class="retreat-name">Los Cabos, Mexico</div>
+          <div class="retreat-desc">Where the Pacific meets the Sea of Cortez.</div>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <div style="margin-top:44px;max-width:1180px;margin-left:auto;margin-right:auto;">
+    <div style="font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:rgba(201,169,110,.6);margin-bottom:20px;">The Unexpected</div>
+    <div class="retreat-grid" style="grid-template-columns:repeat(4,1fr)">
+      <a href="retreats/cartagena.html" class="retreat-card" style="cursor:pointer;display:block">
+        <div class="retreat-photo" style="background-image:url('https://images.unsplash.com/photo-1583531352515-8884af319dc1?auto=format&fit=crop&w=900&q=80'),linear-gradient(160deg,#5a1a0a,#c06020);background-size:cover;background-position:center;">
+          <span class="retreat-tag">Annual Company Retreat</span>
+        </div>
+        <div class="retreat-body">
+          <div class="retreat-name">Cartagena, Colombia</div>
+          <div class="retreat-desc">A walled colonial city on the Caribbean. No US agency is recommending this yet.</div>
+        </div>
+      </a>
+      <a href="retreats/algarve.html" class="retreat-card" style="cursor:pointer;display:block">
+        <div class="retreat-photo" style="background-image:url('https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=80'),linear-gradient(160deg,#0a2040,#2d6080);background-size:cover;background-position:center;">
+          <span class="retreat-tag">Innovation Retreat</span>
+        </div>
+        <div class="retreat-body">
+          <div class="retreat-name">Algarve, Portugal</div>
+          <div class="retreat-desc">Atlantic clifftops and Michelin stars. Europe's most underused US corporate retreat destination.</div>
+        </div>
+      </a>
+      <a href="retreats/lake-como.html" class="retreat-card" style="cursor:pointer;display:block">
+        <div class="retreat-photo" style="background-image:url('https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=80'),linear-gradient(160deg,#0d1a30,#2d5570);background-size:cover;background-position:center;">
+          <span class="retreat-tag">Leadership Summit</span>
+        </div>
+        <div class="retreat-body">
+          <div class="retreat-name">Lake Como, Italy</div>
+          <div class="retreat-desc">16th-century villas on the most elegant lake in Europe.</div>
+        </div>
+      </a>
+      <a href="retreats/puglia.html" class="retreat-card" style="cursor:pointer;display:block">
+        <div class="retreat-photo" style="background:linear-gradient(160deg,#3a2808,#8b6a28);">
+          <span class="retreat-tag">Executive Offsite</span>
+        </div>
+        <div class="retreat-body">
+          <div class="retreat-name">Puglia, Italy</div>
+          <div class="retreat-desc">Ancient masserie, trulli villages, and the heel of Italy. Entirely unlike anything else on this list.</div>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <div style="text-align:center;margin-top:52px">
+    <button class="retreat-cta" onclick="openDraft('retreat')">Talk to Us About Your Offsite</button>
+  </div>
+</section>
+
+<!-- ─── FINAL CTA ─── -->
+<section class="cta-final" id="contact">
+  <span class="tag" style="display:block;">Get Started</span>
+  <h2 class="h2">Let's talk about your company's travel.</h2>
+  <p class="lead">A short call. No slides, no sales pitch — just your current setup and what we'd do differently.</p>
+  <div class="cta-actions">
+    <button class="btn-cta" onclick="openModal('modal-consult')">Request a Consultation</button>
+    <button class="btn-cta-outline" onclick="openModal('modal-email')">Send an Email Instead</button>
+  </div>
+  <p style="margin-top:28px;font-size:13px;color:rgba(247,244,239,.45);">Not ready to commit? <a href="#audit" style="color:var(--gold);border-bottom:1px solid rgba(201,169,110,.4);">Start with a free travel audit instead</a>.</p>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <a href="#top" class="footer-logo">Flyy Highh</a>
+      <p class="footer-tagline">Above the Ordinary. Corporate travel management for executive teams — flat retainer, zero markup.</p>
+    </div>
+    <div>
+      <div class="footer-col-h">Company</div>
+      <ul class="footer-links">
+        <li><a href="#founder">About</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#for-companies">For Companies</a></li>
+        <li><a href="#audit">Free Travel Audit</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-h">Contact</div>
+      <ul class="footer-links">
+        <li><a href="mailto:business@flyyhighh.com">business@flyyhighh.com</a></li>
+        <li><a href="tel:+17185024953">+1 (718) 502-4953</a></li>
+        <li>350 5th Ave, Ste 5900<br>New York, NY 10118</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Flyy Highh. All rights reserved.</span>
+    <span style="display:flex;gap:20px;align-items:center;">
+      <a href="https://www.instagram.com/flyyhighh.co" target="_blank" rel="noopener" style="color:rgba(247,244,239,.45);font-size:12px;letter-spacing:.04em;transition:color .2s;" onmouseover="this.style.color='#c9a96e'" onmouseout="this.style.color='rgba(247,244,239,.45)'">Instagram</a>
+      <a href="https://www.linkedin.com/company/flyy-highh" target="_blank" rel="noopener" style="color:rgba(247,244,239,.45);font-size:12px;letter-spacing:.04em;transition:color .2s;" onmouseover="this.style.color='#c9a96e'" onmouseout="this.style.color='rgba(247,244,239,.45)'">LinkedIn</a>
+      <a href="https://x.com/flyyhighh_co" target="_blank" rel="noopener" style="color:rgba(247,244,239,.45);font-size:12px;letter-spacing:.04em;transition:color .2s;" onmouseover="this.style.color='#c9a96e'" onmouseout="this.style.color='rgba(247,244,239,.45)'">Twitter / X</a>
+    </span>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════
+     MODAL 0 — REQUEST A TRAVEL AUDIT
+     ═══════════════════════════════════════════ -->
+<div class="modal-backdrop" id="modal-audit" onclick="backdropClose(event,'modal-audit')">
+  <div class="modal">
+    <div class="modal-head">
+      <div class="modal-head-text">
+        <span class="tag">Free, No Obligation</span>
+        <div class="modal-title">Request a Travel Audit</div>
+      </div>
+      <button class="modal-close" onclick="closeModal('modal-audit')">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" id="a-name" placeholder="Jane Smith">
+        </div>
+        <div class="form-group">
+          <label>Company *</label>
+          <input type="text" id="a-company" placeholder="Acme Corp">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your Role</label>
+          <select id="a-role">
+            <option value="">Select your role</option>
+            <option>CEO / Founder</option>
+            <option>CFO / Finance Lead</option>
+            <option>COO / Operations</option>
+            <option>Managing Partner</option>
+            <option>HR / People Ops</option>
+            <option>Executive Assistant</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Number of business travellers</label>
+          <select id="a-travelers">
+            <option value="">Select range</option>
+            <option>Under 10</option>
+            <option>10 – 25</option>
+            <option>25 – 60</option>
+            <option>60+</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Current travel management setup</label>
+        <select id="a-current">
+          <option value="">How do you currently manage travel?</option>
+          <option>We book directly / self-serve</option>
+          <option>Online booking tool (Expedia, Google, etc.)</option>
+          <option>Corporate travel platform (Navan, Concur, etc.)</option>
+          <option>Traditional travel management company</option>
+          <option>No system yet</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Estimated monthly travel spend</label>
+          <select id="a-spend">
+            <option value="">Select range</option>
+            <option>Under $10K / month</option>
+            <option>$10K – $30K / month</option>
+            <option>$30K – $75K / month</option>
+            <option>$75K – $150K / month</option>
+            <option>$150K+ / month</option>
+            <option>Prefer not to say</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>12 months of invoices available?</label>
+          <select id="a-invoices">
+            <option value="">Select an option</option>
+            <option>Yes — readily available</option>
+            <option>Yes — can gather them</option>
+            <option>Partially available</option>
+            <option>No — but I can work on it</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Main challenges with your current travel setup</label>
+        <textarea id="a-challenges" placeholder="e.g. we have no visibility into what we're actually spending, our team books inconsistently, we're paying too many transaction fees..."></textarea>
+      </div>
+      <p class="form-note">The audit takes up to two weeks and is entirely free. We'll be in touch within one business day to confirm the next step.</p>
+      <button class="btn-form-submit" onclick="submitAudit()">Send Audit Request →</button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     MODAL 1 — REQUEST A CONSULTATION (form)
+     Submits via mailto: — Kartik should replace
+     with a proper form backend (Formspree, 
+     Netlify Forms, etc.) in production.
+     ═══════════════════════════════════════════ -->
+<div class="modal-backdrop" id="modal-consult" onclick="backdropClose(event,'modal-consult')">
+  <div class="modal">
+    <div class="modal-head">
+      <div class="modal-head-text">
+        <span class="tag">Get In Touch</span>
+        <div class="modal-title">Request a Consultation</div>
+      </div>
+      <button class="modal-close" onclick="closeModal('modal-consult')">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" id="f-name" placeholder="Jane Smith" required>
+        </div>
+        <div class="form-group">
+          <label>Company *</label>
+          <input type="text" id="f-company" placeholder="Acme Corp" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your Role *</label>
+          <select id="f-role">
+            <option value="">Select your role</option>
+            <option>CEO / Founder</option>
+            <option>CFO / Finance Lead</option>
+            <option>COO / Operations</option>
+            <option>Managing Partner</option>
+            <option>HR / People Ops</option>
+            <option>Executive Assistant</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Number of Travelers *</label>
+          <select id="f-travelers">
+            <option value="">Select range</option>
+            <option>Under 10</option>
+            <option>10–25 (Ascent tier)</option>
+            <option>25–60 (Altitude tier)</option>
+            <option>60+ (Summit tier)</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Current Travel Setup</label>
+        <select id="f-current">
+          <option value="">How do you currently manage travel?</option>
+          <option>We book directly / self-serve</option>
+          <option>Online booking tool (Expedia, Google, etc.)</option>
+          <option>Corporate travel platform (Navan, Concur, etc.)</option>
+          <option>Traditional travel management company</option>
+          <option>We don't have a system yet</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Monthly Travel Spend (estimate)</label>
+        <select id="f-spend">
+          <option value="">Select approximate range</option>
+          <option>Under $10K/month</option>
+          <option>$10K–$30K/month</option>
+          <option>$30K–$75K/month</option>
+          <option>$75K–$150K/month</option>
+          <option>$150K+/month</option>
+          <option>Prefer not to say</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Anything specific you'd like to discuss?</label>
+        <textarea id="f-message" placeholder="e.g. we have a major offsite coming up, or we're currently on Navan and want to understand the difference..."></textarea>
+      </div>
+      <p class="form-note">We'll respond within one business day to schedule a short call — no slides, no pitch, just a conversation about your current setup.</p>
+      <button class="btn-form-submit" onclick="submitConsult()">Send Request →</button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     MODAL 2 — EMAIL DRAFT CHOOSER
+     ═══════════════════════════════════════════ -->
+<div class="modal-backdrop" id="modal-email" onclick="backdropClose(event,'modal-email')">
+  <div class="modal">
+    <div class="modal-head">
+      <div class="modal-head-text">
+        <span class="tag">Send an Email</span>
+        <div class="modal-title">What's on your mind?</div>
+      </div>
+      <button class="modal-close" onclick="closeModal('modal-email')">✕</button>
+    </div>
+    <div class="modal-body">
+      <p style="font-size:13.5px;font-weight:300;color:var(--slate);margin-bottom:24px;line-height:1.7;">Pick the option that fits closest — we've pre-written the email so you don't have to start from scratch. Your email client will open with a draft ready to send or edit.</p>
+      <div class="draft-grid">
+
+        <div class="draft-card" onclick="sendDraft('understand')">
+          <div class="draft-card-text">
+            <div class="draft-label">I'd like to understand how Flyy Highh works</div>
+            <div class="draft-desc">Quick overview of the model, what's included, and how onboarding works</div>
+          </div>
+          <div class="draft-arrow">→</div>
+        </div>
+
+        <div class="draft-card" onclick="sendDraft('audit')">
+          <div class="draft-card-text">
+            <div class="draft-label">I'm interested in a free travel audit</div>
+            <div class="draft-desc">I'd like to see where our current travel spend has room to improve</div>
+          </div>
+          <div class="draft-arrow">→</div>
+        </div>
+
+        <div class="draft-card" onclick="sendDraft('retreat')">
+          <div class="draft-card-text">
+            <div class="draft-label">We have a retreat or offsite to plan</div>
+            <div class="draft-desc">Coming up in the next few months and looking for end-to-end support</div>
+          </div>
+          <div class="draft-arrow">→</div>
+        </div>
+
+        <div class="draft-card" onclick="sendDraft('pricing')">
+          <div class="draft-card-text">
+            <div class="draft-label">I'd like to discuss pricing or a custom arrangement</div>
+            <div class="draft-desc">Our team size or needs don't fit neatly into the tiers shown</div>
+          </div>
+          <div class="draft-arrow">→</div>
+        </div>
+
+        <div class="draft-divider">— or —</div>
+
+        <div class="draft-card" onclick="sendDraft('custom')">
+          <div class="draft-card-text">
+            <div class="draft-label">Write my own email</div>
+            <div class="draft-desc">Open a blank email to business@flyyhighh.com</div>
+          </div>
+          <div class="draft-arrow">→</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ─── MODAL HELPERS ─── */
+function openModal(id) {
+  document.getElementById(id).classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal(id) {
+  document.getElementById(id).classList.remove('open');
+  document.body.style.overflow = '';
+}
+function backdropClose(e, id) {
+  if (e.target === document.getElementById(id)) closeModal(id);
+}
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') document.querySelectorAll('.modal-backdrop.open').forEach(m => { m.classList.remove('open'); document.body.style.overflow = ''; });
+});
+
+/* ─── NAV SCROLL ─── */
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').classList.toggle('solid', scrollY > 40);
+});
+
+/* ─── AUDIT FORM → MAILTO ─── */
+function submitAudit() {
+  const name     = document.getElementById('a-name').value.trim();
+  const company  = document.getElementById('a-company').value.trim();
+  const role     = document.getElementById('a-role').value;
+  const travelers= document.getElementById('a-travelers').value;
+  const current  = document.getElementById('a-current').value;
+  const spend    = document.getElementById('a-spend').value;
+  const invoices = document.getElementById('a-invoices').value;
+  const challenges = document.getElementById('a-challenges').value.trim();
+
+  if (!name || !company) { alert('Please enter your name and company.'); return; }
+
+  const subject = encodeURIComponent('Travel Audit Request — ' + company);
+  const body = encodeURIComponent(
+    'Hi Flyy Highh,\n\n' +
+    'I\'d like to request a free travel audit for our company.\n\n' +
+    '— Name: ' + name + '\n' +
+    '— Company: ' + company + '\n' +
+    '— Role: ' + (role || 'Not specified') + '\n' +
+    '— Business travellers: ' + (travelers || 'Not specified') + '\n' +
+    '— Current travel setup: ' + (current || 'Not specified') + '\n' +
+    '— Monthly travel spend: ' + (spend || 'Not specified') + '\n' +
+    '— 12 months of invoices: ' + (invoices || 'Not specified') + '\n' +
+    (challenges ? '\nMain challenges:\n' + challenges + '\n' : '') +
+    '\nLooking forward to hearing from you.\n\n' + name
+  );
+
+  window.location.href = 'mailto:business@flyyhighh.com?subject=' + subject + '&body=' + body;
+  closeModal('modal-audit');
+}
+
+/* ─── CONSULTATION FORM → MAILTO ─── */
+function submitConsult() {
+  const name     = document.getElementById('f-name').value.trim();
+  const company  = document.getElementById('f-company').value.trim();
+  const role     = document.getElementById('f-role').value;
+  const travelers= document.getElementById('f-travelers').value;
+  const current  = document.getElementById('f-current').value;
+  const spend    = document.getElementById('f-spend').value;
+  const message  = document.getElementById('f-message').value.trim();
+
+  if (!name || !company) { alert('Please enter your name and company.'); return; }
+
+  const subject = encodeURIComponent('Consultation Request — ' + company);
+  const body = encodeURIComponent(
+    'Hi Flyy Highh,\n\n' +
+    'I\'d like to request a consultation to discuss corporate travel management for our team.\n\n' +
+    '— Name: ' + name + '\n' +
+    '— Company: ' + company + '\n' +
+    '— Role: ' + (role || 'Not specified') + '\n' +
+    '— Traveler count: ' + (travelers || 'Not specified') + '\n' +
+    '— Current travel setup: ' + (current || 'Not specified') + '\n' +
+    '— Monthly travel spend: ' + (spend || 'Not specified') + '\n' +
+    (message ? '\nAdditional notes:\n' + message + '\n' : '') +
+    '\nLooking forward to hearing from you.\n\n' + name
+  );
+
+  window.location.href = 'mailto:business@flyyhighh.com?subject=' + subject + '&body=' + body;
+  closeModal('modal-consult');
+}
+
+/* ─── EMAIL DRAFT CHOOSER ─── */
+function openDraft(type) { sendDraft(type); }
+
+const drafts = {
+  understand: {
+    subject: 'Quick question about Flyy Highh',
+    body: 'Hi Flyy Highh,\n\nI came across your website and I\'d like to understand a bit more about how the model works — specifically how the flat retainer covers bookings and what the onboarding process looks like.\n\nWould love a quick call or a brief overview when you have a moment.\n\nThanks,'
+  },
+  audit: {
+    subject: 'Interested in a free travel audit',
+    body: 'Hi Flyy Highh,\n\nI\'d like to take you up on the free travel audit. We\'ve been managing corporate travel through [current setup] and I\'m curious to see where our spend has room to improve.\n\nHappy to share 12 months of invoices once we\'ve had a quick intro call. What does the next step look like?\n\nThanks,'
+  },
+  retreat: {
+    subject: 'Offsite / retreat planning enquiry',
+    body: 'Hi Flyy Highh,\n\nWe\'re planning an offsite for our team — approximately [headcount] people, tentatively [timeframe]. We\'re looking for end-to-end support covering travel, accommodation, and venue.\n\nCould we get on a quick call to discuss scope and what you\'d put together?\n\nThanks,'
+  },
+  pricing: {
+    subject: 'Pricing discussion — custom arrangement',
+    body: 'Hi Flyy Highh,\n\nI\'ve looked through the pricing tiers on your site and I\'d like to discuss whether there\'s a fit for our situation — [brief description of team size or specific need].\n\nIs there flexibility, and what would the right conversation look like?\n\nThanks,'
+  },
+  custom: {
+    subject: '',
+    body: ''
+  }
+};
+
+function sendDraft(type) {
+  const d = drafts[type];
+  const subject = encodeURIComponent(d.subject);
+  const body = encodeURIComponent(d.body);
+  window.location.href = 'mailto:business@flyyhighh.com?subject=' + subject + '&body=' + body;
+  closeModal('modal-email');
+}
+
+/* Scroll reveal */
+(function(){
+  var els = document.querySelectorAll('.sec-header, .cc-card, .founder-layout > *, .switch-col, .audit-row, .audit-card, .plan, .retreat-card, .day, .hotel-card, .dining-card, .exp-card, .exp-feature, .handles-grid, .meta-strip .meta-item, .cta-actions');
+  els.forEach(function(el){ el.classList.add('rv'); });
+  ['.cc-card','.plan','.retreat-card','.hotel-card','.exp-card','.audit-row'].forEach(function(sel){
+    document.querySelectorAll(sel).forEach(function(el,i){ el.classList.add('rv-d'+(i%4+1)); });
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{ threshold:0.12, rootMargin:'0px 0px -40px 0px' });
+  els.forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>
